@@ -19,8 +19,8 @@ public class Taxi extends Vehicle {
     @Override
     public String getDetails() {
         if (airConditioned) {
-            return super.getDetails() + " | A/C: Yes";
+            return super.getDetails() + ", A/C: Yes";
         }
-        return super.getDetails() + " | A/C: No";
+        return super.getDetails() + ", A/C: No";
     }
 }

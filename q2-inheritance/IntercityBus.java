@@ -13,6 +13,6 @@ public class IntercityBus extends Vehicle {
 
     @Override
     public String getDetails() {
-        return super.getDetails() + " | Company: " + company;
+        return super.getDetails() + ", Company: " + company;
     }
 }

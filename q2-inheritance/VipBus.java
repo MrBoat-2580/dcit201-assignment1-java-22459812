@@ -15,8 +15,8 @@ public class VipBus extends IntercityBus {
     @Override
     public String getDetails() {
         if (hasWifi) {
-            return super.getDetails() + " | Wi-Fi: Yes";
+            return super.getDetails() + ", Wi-Fi: Yes";
         }
-        return super.getDetails() + " | Wi-Fi: No";
+        return super.getDetails() + ", Wi-Fi: No";
     }
 }

@@ -32,7 +32,7 @@ public abstract class Notification {
             preview = message.substring(0, 30) + "...";
         }
 
-        return getChannel() + " | To: " + recipient + " | Message: " + preview
-                + " | Cost: GHS " + String.format("%.2f", getCost());
+        return getChannel() + ", To: " + recipient + ", Message: " + preview
+                + ", Cost: GHS " + String.format("%.2f", getCost());
     }
 }
